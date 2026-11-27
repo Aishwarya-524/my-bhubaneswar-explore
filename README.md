@@ -5,6 +5,11 @@
 ExploreBBSR is a full-stack city discovery platform designed to help people explore Bhubaneswar, Odisha. Discover popular places, temples, heritage sites, food, cafes, events, transport information, and local news in one place.
 
 
+## Screenshots
+
+### Homepage
+
+![ExploreBBSR Homepage](explore-bbsr/public/images/homepage.png)
 
 ## Features
 
